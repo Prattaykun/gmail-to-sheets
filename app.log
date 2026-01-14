@@ -1,0 +1,114 @@
+2026-01-14 20:51:54,767 - INFO - Script started
+2026-01-14 20:51:55,456 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-01-14 20:51:56,365 - INFO - Script finished
+2026-01-14 20:52:29,399 - INFO - Script started
+2026-01-14 20:52:29,439 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-01-14 20:52:30,220 - INFO - Script finished
+2026-01-14 20:54:04,548 - INFO - Script started
+2026-01-14 20:54:04,553 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-01-14 20:54:05,373 - INFO - Script finished
+2026-01-14 21:00:02,100 - INFO - Script started
+2026-01-14 21:00:02,109 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-01-14 21:00:04,649 - INFO - Processed email: 19bbd1422d9f3366
+2026-01-14 21:00:05,480 - INFO - Processed email: 19bbd134b552d222
+2026-01-14 21:00:06,347 - INFO - Processed email: 19bbd083636ed67e
+2026-01-14 21:00:07,302 - INFO - Processed email: 19bbbae0b8f56434
+2026-01-14 21:00:08,244 - INFO - Processed email: 19bbb796cd35ddb7
+2026-01-14 21:00:09,084 - INFO - Processed email: 19bbac28e917e0e6
+2026-01-14 21:00:09,958 - INFO - Processed email: 19bba50a596d43b1
+2026-01-14 21:00:10,818 - INFO - Processed email: 19bba44019a88a05
+2026-01-14 21:00:11,715 - INFO - Processed email: 19bb9d30f7679996
+2026-01-14 21:00:12,586 - INFO - Processed email: 19bb973effc0c685
+2026-01-14 21:00:13,509 - INFO - Processed email: 19bb94f5b957de5b
+2026-01-14 21:00:14,463 - INFO - Processed email: 19bb94875fd86eaa
+2026-01-14 21:00:15,311 - INFO - Processed email: 19bb9484c33887be
+2026-01-14 21:00:16,312 - INFO - Processed email: 19bb9410197c576b
+2026-01-14 21:00:17,196 - INFO - Processed email: 19bb940d1d3ea23a
+2026-01-14 21:00:18,050 - INFO - Processed email: 19bb9409a241de9e
+2026-01-14 21:00:19,057 - INFO - Processed email: 19b7240ead31cce6
+2026-01-14 21:00:19,958 - INFO - Processed email: 19b71e61b2d158aa
+2026-01-14 21:00:20,918 - INFO - Processed email: 19b71a10b27dd4a5
+2026-01-14 21:00:21,783 - INFO - Processed email: 19b707bdb4547ef1
+2026-01-14 21:00:22,680 - INFO - Processed email: 19b6fe1d47de8385
+2026-01-14 21:00:23,533 - INFO - Processed email: 19b6e949a417b689
+2026-01-14 21:00:24,351 - INFO - Processed email: 19b6e0bf49d6a1e5
+2026-01-14 21:00:25,238 - INFO - Processed email: 19b6c7ac0867987e
+2026-01-14 21:00:26,161 - INFO - Processed email: 19b6c36e955a2956
+2026-01-14 21:00:27,015 - INFO - Processed email: 19b6c0e297352f0a
+2026-01-14 21:00:28,015 - INFO - Processed email: 19b6b8b7e466a375
+2026-01-14 21:00:28,905 - INFO - Processed email: 19b6b453fecc8f90
+2026-01-14 21:00:29,775 - INFO - Processed email: 19b6abbc6d487c40
+2026-01-14 21:00:30,601 - INFO - Processed email: 19b69d78c696b641
+2026-01-14 21:00:31,463 - INFO - Processed email: 19b69456d8852590
+2026-01-14 21:00:32,342 - INFO - Processed email: 19b68b4faa8d9090
+2026-01-14 21:00:33,216 - INFO - Processed email: 19b67d979eac94d7
+2026-01-14 21:00:34,058 - INFO - Processed email: 19b6754537c3b103
+2026-01-14 21:00:34,982 - INFO - Processed email: 19b6599cc33cde05
+2026-01-14 21:00:35,869 - INFO - Processed email: 19b6357b02293062
+2026-01-14 21:00:36,710 - INFO - Processed email: 19b622df48a1b1a2
+2026-01-14 21:00:37,565 - INFO - Processed email: 19b61a01f43aba32
+2026-01-14 21:00:39,176 - INFO - Processed email: 19b5feed9b3639dd
+2026-01-14 21:00:40,107 - INFO - Processed email: 19b5f91a7bbcac25
+2026-01-14 21:00:41,007 - INFO - Processed email: 19b5ed1d3b78a9d5
+2026-01-14 21:00:41,922 - INFO - Processed email: 19b5e2754df4328f
+2026-01-14 21:00:42,793 - INFO - Processed email: 19b5d93cc5bd4be7
+2026-01-14 21:00:43,663 - INFO - Processed email: 19b5d5af38c0faec
+2026-01-14 21:00:44,616 - INFO - Processed email: 19b5d35b87e9d1eb
+2026-01-14 21:00:45,513 - INFO - Processed email: 19b5d079c9f5b519
+2026-01-14 21:00:46,336 - INFO - Processed email: 19b5bd30cf176c5f
+2026-01-14 21:00:47,178 - INFO - Processed email: 19b59ae268fe53e7
+2026-01-14 21:00:48,176 - INFO - Processed email: 19b5999edbb328dc
+2026-01-14 21:00:49,060 - INFO - Processed email: 19b593a108fd649f
+2026-01-14 21:00:49,936 - INFO - Processed email: 19b5895a0bafe51f
+2026-01-14 21:00:50,804 - INFO - Processed email: 19b56de9873da931
+2026-01-14 21:00:51,777 - INFO - Processed email: 19b562af5115012a
+2026-01-14 21:00:52,643 - INFO - Processed email: 19b5469fc8523d57
+2026-01-14 21:00:53,567 - INFO - Processed email: 19b53fd2d5337df5
+2026-01-14 21:00:54,396 - INFO - Processed email: 19b53529e3d0f416
+2026-01-14 21:00:55,342 - INFO - Processed email: 19b5339464dfebcc
+2026-01-14 21:00:56,264 - INFO - Processed email: 19b53260c69b1240
+2026-01-14 21:00:57,138 - INFO - Processed email: 19b51cf8faccde3f
+2026-01-14 21:00:58,098 - INFO - Processed email: 19b51660e6b415dc
+2026-01-14 21:00:59,695 - INFO - Processed email: 19b51076ee7c760f
+2026-01-14 21:01:00,579 - INFO - Processed email: 19b50d9d599242b3
+2026-01-14 21:01:01,441 - INFO - Processed email: 19b50583289cc970
+2026-01-14 21:01:02,397 - INFO - Processed email: 19b5056cc24db1e9
+2026-01-14 21:01:03,339 - INFO - Processed email: 19b4dffaed5563fb
+2026-01-14 21:01:04,283 - INFO - Processed email: 19b4dec8e881736b
+2026-01-14 21:01:05,144 - INFO - Processed email: 19b4ca32f0b49f65
+2026-01-14 21:01:06,034 - INFO - Processed email: 19b4be4e72d21e1b
+2026-01-14 21:01:06,877 - INFO - Processed email: 19b4acb5021cc2eb
+2026-01-14 21:01:07,934 - INFO - Processed email: 19b4ac62e275def6
+2026-01-14 21:01:08,931 - INFO - Processed email: 19b49f03be1430df
+2026-01-14 21:01:09,786 - INFO - Processed email: 19b497b2652df70a
+2026-01-14 21:01:10,648 - INFO - Processed email: 19b49634fb13c7ba
+2026-01-14 21:01:11,536 - INFO - Processed email: 19b48f6770e6badb
+2026-01-14 21:01:12,474 - INFO - Processed email: 19b48d958f034f9a
+2026-01-14 21:01:13,320 - INFO - Processed email: 19b46e434c6d4e5d
+2026-01-14 21:01:14,159 - INFO - Processed email: 19b46e4328533f5b
+2026-01-14 21:01:15,090 - INFO - Processed email: 19b454ae2511407d
+2026-01-14 21:01:15,940 - INFO - Processed email: 19b44c1c461bcb66
+2026-01-14 21:01:16,827 - INFO - Processed email: 19b43b2f8ad844ff
+2026-01-14 21:01:17,660 - INFO - Processed email: 19b429d6439abed0
+2026-01-14 21:01:18,534 - INFO - Processed email: 19b4243f0335c706
+2026-01-14 21:01:19,430 - INFO - Processed email: 19b4192df93e734f
+2026-01-14 21:01:20,326 - INFO - Processed email: 19b3f579f1290974
+2026-01-14 21:01:21,177 - INFO - Processed email: 19b3ea6976e87af9
+2026-01-14 21:01:22,022 - INFO - Processed email: 19b3e8ca0538cf3a
+2026-01-14 21:01:22,930 - INFO - Processed email: 19b3e02701d93c84
+2026-01-14 21:01:23,888 - INFO - Processed email: 19b3c70d9dc69536
+2026-01-14 21:01:24,815 - INFO - Processed email: 19b3a7521a30c8b3
+2026-01-14 21:01:26,329 - INFO - Processed email: 19b39d9b9efa056e
+2026-01-14 21:01:27,209 - INFO - Processed email: 19b39663f2cf2668
+2026-01-14 21:01:28,064 - INFO - Processed email: 19b395a407e630d9
+2026-01-14 21:01:28,966 - INFO - Processed email: 19b39282152fa4b6
+2026-01-14 21:01:29,925 - INFO - Processed email: 19b3923182603d4f
+2026-01-14 21:01:30,823 - INFO - Processed email: 19b373d5b8804633
+2026-01-14 21:01:31,721 - INFO - Processed email: 19b371b9cda51911
+2026-01-14 21:01:32,636 - INFO - Processed email: 19b358c9a92c40a6
+2026-01-14 21:01:33,566 - INFO - Processed email: 19b343fe58ac3fe3
+2026-01-14 21:01:34,431 - INFO - Processed email: 19b34243a7b7489f
+2026-01-14 21:01:35,374 - INFO - Processed email: 19b32dcec1818e73
+2026-01-14 21:01:35,380 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-01-14 21:01:37,768 - INFO - Appended 100 rows to sheet
+2026-01-14 21:01:37,770 - INFO - Script finished

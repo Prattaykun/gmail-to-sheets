@@ -7,4 +7,7 @@ SPREADSHEET_ID = "16EcebLpBX-wqsIleZK_80A4ewNRvM439DDIORh0PjK0"
 SHEET_NAME = "Sheet1"
 STATE_FILE = "state.json"
 
-SUBJECT_FILTER = None  # Example: "Invoice"
+# BONUS
+SUBJECT_FILTER = None   # or None
+MAX_RETRIES = 3
+LOG_FILE = "app.log"
