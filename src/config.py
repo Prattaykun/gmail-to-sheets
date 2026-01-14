@@ -8,6 +8,6 @@ SHEET_NAME = "Sheet1"
 STATE_FILE = "state.json"
 
 # BONUS
-SUBJECT_FILTER = None   # or None
+SUBJECT_FILTER = None   # or (no-reply, Invoice, etc.) 
 MAX_RETRIES = 3
 LOG_FILE = "app.log"
